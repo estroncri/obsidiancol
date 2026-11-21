@@ -1,4 +1,4 @@
-/* Catálogo OBSIDIAN — 233 modelos (proveedores: korvenoficial.store y BAKAYOCO).
+/* Catálogo OBSIDIAN — 249 modelos (proveedores: korvenoficial.store y BAKAYOCO).
  *
  * Para agregar un par:
  *  1. Copia un bloque completo y cambia: id (único), slug (la dirección de su página,
@@ -717,13 +717,13 @@ window.OBSIDIAN_PRODUCTS = [
     "marca": "Nike",
     "nombre": "Running",
     "color": "Negro · Blanco",
-    "precio": 130000,
+    "precio": 150000,
     "etiqueta": "Nuevo",
     "descripcion": "Tenis de correr negro con swoosh blanco. Liviano y cómodo.",
     "tallas": [40, 41, 42, 43, 44],
     "genero": "Hombre",
     "colecciones": ["runner"],
-    "imagenes": ["img/products/nike-running-negro-1.jpg"],
+    "imagenes": ["img/products/nike-running-negro-1.jpg", "img/products/nike-running-negro-2.jpg"],
     "agotado": false
   },
   {
@@ -1796,7 +1796,7 @@ window.OBSIDIAN_PRODUCTS = [
     "marca": "Jordan",
     "nombre": "Air Jordan 3",
     "color": "Crema",
-    "precio": 140000,
+    "precio": 150000,
     "etiqueta": "Nuevo",
     "descripcion": "El Jordan 3 todo en tono crema, con el estampado de cemento en el mismo color.",
     "tallas": [40, 41, 42, 43, 44],
@@ -3246,13 +3246,13 @@ window.OBSIDIAN_PRODUCTS = [
     "marca": "Adidas",
     "nombre": "Samba",
     "color": "Crema · Leopardo",
-    "precio": 140000,
+    "precio": 145000,
     "etiqueta": "Nuevo",
     "descripcion": "Samba crema con franjas de leopardo y suela de goma, en tallas de dama.",
     "tallas": [36, 37, 38, 39],
     "genero": "Mujer",
     "colecciones": [],
-    "imagenes": ["img/products/b5-samba-leopardo-1.jpg"],
+    "imagenes": ["img/products/b5-samba-leopardo-1.jpg", "img/products/b5-samba-leopardo-2.jpg"],
     "agotado": false
   },
   {
@@ -3891,6 +3891,300 @@ window.OBSIDIAN_PRODUCTS = [
     "genero": "Mujer",
     "colecciones": ["runner"],
     "imagenes": ["img/products/b6-gelnyc-rosado-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-diesel-negro-gris",
+    "slug": "diesel-runner-negro-gris",
+    "marca": "Diesel",
+    "nombre": "Runner",
+    "color": "Negro · Gris",
+    "precio": 165000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Runner Diesel negro con detalles grises y el logo D a un lado.",
+    "tallas": [40, 41, 42, 43, 44],
+    "genero": "Hombre",
+    "colecciones": ["blackout"],
+    "imagenes": ["img/products/b7-diesel-negro-gris-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-diesel-negro-goma",
+    "slug": "diesel-runner-negro-suela-goma",
+    "marca": "Diesel",
+    "nombre": "Runner",
+    "color": "Negro · Suela goma",
+    "precio": 165000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Runner Diesel en gamuza y malla negra con suela de goma.",
+    "tallas": [40, 41, 42, 43, 44],
+    "genero": "Hombre",
+    "colecciones": ["blackout"],
+    "imagenes": ["img/products/b7-diesel-negro-goma-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-diesel-negro-talon-blanco",
+    "slug": "diesel-sneaker-negro-talon-blanco",
+    "marca": "Diesel",
+    "nombre": "Sneaker",
+    "color": "Negro · Talón blanco",
+    "precio": 165000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Sneaker Diesel en cuero negro con talón blanco y suela blanca.",
+    "tallas": [40, 41, 42, 43, 44],
+    "genero": "Hombre",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-diesel-negro-talon-blanco-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-polo-club-colores",
+    "slug": "polo-club-runner-varios-colores",
+    "marca": "Polo Club",
+    "nombre": "Runner",
+    "color": "Varios colores",
+    "precio": 160000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Runner Polo Club en 8 colores. Elige el tuyo antes de agregarlo a la bolsa.",
+    "tallas": [40, 41, 42, 43, 44],
+    "genero": "Hombre",
+    "colecciones": ["runner"],
+    "imagenes": ["img/products/b7-polo-club-colores-1.jpg", "img/products/b7-polo-club-colores-2.jpg", "img/products/b7-polo-club-colores-3.jpg", "img/products/b7-polo-club-colores-4.jpg", "img/products/b7-polo-club-colores-5.jpg", "img/products/b7-polo-club-colores-6.jpg", "img/products/b7-polo-club-colores-7.jpg", "img/products/b7-polo-club-colores-8.jpg"],
+    "colores": [
+      {
+        "nombre": "Azul marino · Rojo",
+        "foto": 1
+      },
+      {
+        "nombre": "Beige · Verde · Naranja",
+        "foto": 2
+      },
+      {
+        "nombre": "Negro · Gris",
+        "foto": 3
+      },
+      {
+        "nombre": "Gris · Blanco",
+        "foto": 4
+      },
+      {
+        "nombre": "Verde oliva",
+        "foto": 5
+      },
+      {
+        "nombre": "Negro · Rojo",
+        "foto": 6
+      },
+      {
+        "nombre": "Azul · Gris · Beige",
+        "foto": 7
+      },
+      {
+        "nombre": "Azul oscuro · Rojo",
+        "foto": 8
+      }
+    ],
+    "agotado": false
+  },
+  {
+    "id": "b7-dunk-crema-chocolate",
+    "slug": "nike-dunk-low-crema-chocolate",
+    "marca": "Nike",
+    "nombre": "Dunk Low",
+    "color": "Crema · Chocolate",
+    "precio": 135000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Nike Dunk Low crema con chocolate, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-dunk-crema-chocolate-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-j1-mid-beige",
+    "slug": "air-jordan-1-mid-beige-blanco-suela-goma",
+    "marca": "Jordan",
+    "nombre": "Air Jordan 1 Mid",
+    "color": "Beige · Blanco · Suela goma",
+    "precio": 150000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Air Jordan 1 Mid blanco con beige y suela de goma, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-j1-mid-beige-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-running-adidas-colores",
+    "slug": "adidas-running-varios-colores",
+    "marca": "Adidas",
+    "nombre": "Running",
+    "color": "Varios colores",
+    "precio": 150000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Running Adidas liviano en 2 colores, en tallas de dama. Elige el tuyo antes de agregarlo a la bolsa.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": ["runner"],
+    "imagenes": ["img/products/b7-running-adidas-colores-1.jpg", "img/products/b7-running-adidas-colores-2.jpg"],
+    "colores": [
+      {
+        "nombre": "Celeste · Negro · Fucsia",
+        "foto": 1
+      },
+      {
+        "nombre": "Blanco · Gris",
+        "foto": 2
+      }
+    ],
+    "agotado": false
+  },
+  {
+    "id": "b7-puma-suede-xl-dama",
+    "slug": "puma-suede-xl-varios-colores",
+    "marca": "Puma",
+    "nombre": "Suede XL",
+    "color": "Varios colores",
+    "precio": 150000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Puma Suede XL de suela gruesa en 2 colores, en tallas de dama. Elige el tuyo antes de agregarlo a la bolsa.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-puma-suede-xl-dama-1.jpg", "img/products/b7-puma-suede-xl-dama-2.jpg"],
+    "colores": [
+      {
+        "nombre": "Blanco · Franja negra",
+        "foto": 1
+      },
+      {
+        "nombre": "Blanco",
+        "foto": 2
+      }
+    ],
+    "agotado": false
+  },
+  {
+    "id": "b7-ua-bota-negro",
+    "slug": "under-armour-bota-negro",
+    "marca": "Under Armour",
+    "nombre": "Bota",
+    "color": "Negro",
+    "precio": 180000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Bota Under Armour negra con cierre de rueda, liviana y resistente.",
+    "tallas": [40, 41, 42, 43, 44, 45],
+    "genero": "Hombre",
+    "colecciones": ["blackout"],
+    "imagenes": ["img/products/b7-ua-bota-negro-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-j3-blanco-plata",
+    "slug": "air-jordan-3-blanco-plata",
+    "marca": "Jordan",
+    "nombre": "Air Jordan 3",
+    "color": "Blanco · Plata",
+    "precio": 150000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Air Jordan 3 blanco con detalles plateados, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-j3-blanco-plata-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-bape-negro-rojo",
+    "slug": "bape-sta-negro-rojo-tiburon",
+    "marca": "BAPE",
+    "nombre": "Bape Sta",
+    "color": "Negro · Rojo · Tiburón",
+    "precio": 140000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Bape Sta en charol negro con la estrella roja y boca de tiburón, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-bape-negro-rojo-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-initiator-blanco-gris",
+    "slug": "nike-initiator-blanco-gris-swoosh-cafe",
+    "marca": "Nike",
+    "nombre": "Initiator",
+    "color": "Blanco · Gris · Swoosh café",
+    "precio": 155000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Nike Initiator blanco con gris y swoosh café, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": ["runner"],
+    "imagenes": ["img/products/b7-initiator-blanco-gris-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-airmax97-blanco-morado",
+    "slug": "nike-air-max-97-blanco-negro-morado",
+    "marca": "Nike",
+    "nombre": "Air Max 97",
+    "color": "Blanco · Negro · Morado",
+    "precio": 155000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Nike Air Max 97 blanco con negro y morado, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": ["runner"],
+    "imagenes": ["img/products/b7-airmax97-blanco-morado-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-dunk-blanco-swoosh-negro",
+    "slug": "nike-dunk-low-blanco-swoosh-negro-suela-goma",
+    "marca": "Nike",
+    "nombre": "Dunk Low",
+    "color": "Blanco · Swoosh negro · Suela goma",
+    "precio": 150000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Nike Dunk Low blanco con swoosh negro y suela de goma, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-dunk-blanco-swoosh-negro-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-free-metcon-blanco",
+    "slug": "nike-free-metcon-blanco",
+    "marca": "Nike",
+    "nombre": "Free Metcon",
+    "color": "Blanco",
+    "precio": 140000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Nike Free Metcon blanco para entrenar, en tallas de dama.",
+    "tallas": [36, 37, 38, 39],
+    "genero": "Mujer",
+    "colecciones": [],
+    "imagenes": ["img/products/b7-free-metcon-blanco-1.jpg"],
+    "agotado": false
+  },
+  {
+    "id": "b7-af1-rojo",
+    "slug": "nike-air-force-1-rojo",
+    "marca": "Nike",
+    "nombre": "Air Force 1",
+    "color": "Rojo",
+    "precio": 170000,
+    "etiqueta": "Nuevo",
+    "descripcion": "Air Force 1 todo rojo con el swoosh delineado en blanco.",
+    "tallas": [40, 41, 42, 43, 44, 45],
+    "genero": "Hombre",
+    "colecciones": ["icons"],
+    "imagenes": ["img/products/b7-af1-rojo-1.jpg"],
     "agotado": false
   }
 ];
